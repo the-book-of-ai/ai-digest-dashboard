@@ -40,7 +40,7 @@
   var searchData = null;
   var digestData = null;
   var currentDate = null;
-  var searchAll = true;
+  var searchAll = false;
   var dayItems = null;
   var dayItemsDate = null;
   var dayLoadToken = 0;
@@ -283,7 +283,7 @@
     var params = new URLSearchParams();
     if (currentDate && currentDate !== todayISO()) params.set("date", currentDate);
     if (f.q) params.set("q", f.q);
-    if (!searchAll) params.set("scope", "day");
+    if (searchAll) params.set("scope", "all");
     var qs = params.toString();
     var next = window.location.pathname + (qs ? "?" + qs : "");
     if (next !== window.location.pathname + window.location.search) {
@@ -335,7 +335,7 @@
     var requestedDate = currentDate;
     var finish = function (items) {
       if (token !== dayLoadToken || !searching() || searchAll || currentDate !== requestedDate) return;
-      var hits = items.filter(function (item) { return matches(item, f); });
+      var hits = items.concat(digestItems(requestedDate)).filter(function (item) { return matches(item, f); });
       el.summary.textContent = hits.length + (hits.length === 1 ? " item" : " items") + " match on " + formatLong(requestedDate) + ".";
       showMessage("");
       setBusy(false);
@@ -485,7 +485,7 @@
     var date = params.get("date");
     currentDate = clampDate(date && isISODate(date) ? date : todayISO());
     el.query.value = params.get("q") || "";
-    searchAll = params.get("scope") !== "day";
+    searchAll = params.get("scope") === "all";
   }
 
   function bind() {
@@ -505,7 +505,7 @@
     });
     el.clear.addEventListener("click", function () {
       el.query.value = "";
-      searchAll = true;
+      searchAll = false;
       shown = PAGE_SIZE;
       refresh();
     });
