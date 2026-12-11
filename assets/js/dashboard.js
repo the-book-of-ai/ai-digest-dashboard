@@ -37,6 +37,7 @@
 
   var indexData = null;
   var searchData = null;
+  var digestData = null;
   var currentDate = null;
   var requestToken = 0;
   var shown = PAGE_SIZE;
@@ -243,6 +244,35 @@
     return true;
   }
 
+  function digestItems(date) {
+    if (!digestData) return [];
+    return digestData.items.filter(function (item) {
+      return !date || item.date === date;
+    });
+  }
+
+  function renderDigest(date) {
+    var box = document.getElementById("breaking-news");
+    box.textContent = "";
+    if (searching()) return;
+    var items = digestItems(date);
+    if (!items.length) return;
+    var header = node("h3", "breaking-news__title", "Breaking news");
+    box.appendChild(header);
+    var list = node("ul", "breaking-news__list");
+    items.forEach(function (item) {
+      var li = node("li");
+      var a = node("a", "", item.title);
+      a.href = safeUrl(item.url);
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      li.appendChild(a);
+      li.appendChild(document.createTextNode(" (" + item.date + ")"));
+      list.appendChild(li);
+    });
+    box.appendChild(list);
+  }
+
   function syncUrl() {
     var f = filters();
     var params = new URLSearchParams();
@@ -269,6 +299,7 @@
     else el.today.removeAttribute("aria-current");
     el.jump.value = currentDate;
     el.clear.hidden = !searching();
+    renderDigest(currentDate);
   }
 
   function refresh() {
@@ -284,11 +315,12 @@
       return;
     }
     var f = filters();
-    var hits = searchData.items.filter(function (item) { return matches(item, f); });
+    var items = searchData.items.concat(digestItems(null));
+    var hits = items.filter(function (item) { return matches(item, f); });
     el.summary.textContent = hits.length + (hits.length === 1 ? " item" : " items") + " match.";
     showMessage("");
     setBusy(false);
-    render(hits, { showDate: true, emptyText: "No items match. Try fewer words or clear the filters." });
+    render(hits, { showDate: true, emptyText: "No items match. Try fewer words or clear the search." });
   }
 
   function showDay(date) {
@@ -428,9 +460,11 @@
   Promise.all([
     fetchJSON("index.json"),
     fetchJSON("search-index.json").catch(function () { return { themes: [], items: [] }; }),
+    fetchJSON("digest/latest.json").catch(function () { return null; }),
   ]).then(function (results) {
     indexData = results[0];
     searchData = results[1];
+    digestData = results[2];
     if (indexData.generated_at) el.updated.textContent = "Last updated " + formatStamp(indexData.generated_at) + ".";
     fillSelects();
     renderHealth();

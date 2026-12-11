@@ -1,0 +1,549 @@
+{
+  "year": 2026,
+  "month": 12,
+  "source": "file:///home/scuser/projects/the-book-of-ai/source/digest/2026-12-December-digest.qmd",
+  "generated_at": "2026-12-11T22:13:12+00:00",
+  "items": [
+    {
+      "id": "11c4e45c48d0b1e5",
+      "title": "Amazon releases Ergo, a 1.1T-parameter open-weights MoE model for coding and agents",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "date": "2026-12-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "ef57332e9c4801f2",
+      "title": "NVIDIA unveils the Nemotron 4 open model family, with Nemotron 4 Super due in early 2027",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "date": "2026-12-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "e04dfccde6a6d351",
+      "title": "OpenAI launches GPT-6.2 Cyber in early access on the API, Codex and Amazon Bedrock",
+      "url": "https://x.com/OpenAI/status/2127922309256388620",
+      "date": "2026-12-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "baf1cb8dc2c1a602",
+      "title": "Anthropic brings redesigned Claude Projects, with one coordinator conversation running parallel threads, to Team and Enterprise in beta",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "date": "2026-12-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "649379e1932f5cda",
+      "title": "NVIDIA and SpaceX announce Kyber Galaxy, a Vera Rubin NVL72 platform for orbital data centers",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "date": "2026-12-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "5ff06e9d46729b1d",
+      "title": "Google updates Antigravity's terms to allow calling the AGY harness from other harnesses",
+      "url": "https://x.com/_mohansolo/status/2127598572006744189",
+      "date": "2026-12-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "e0e34a58d7929e9b",
+      "title": "Z.ai releases GLM-5.4, its first flagship model built on a looped-layer Loop Transformer design, with a 1M-token context",
+      "url": "https://x.com/Zai_org/status/2127978422441767192",
+      "date": "2026-12-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "6b70a5fcc1d58cbd",
+      "title": "Ai2 releases MolmoWeb 2, fully open visual web agents (4B, 9B, 27B) trained with RL on live websites",
+      "url": "https://x.com/allen_ai/status/2128163475713106245",
+      "date": "2026-12-02",
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "b5df5a8c589ce74b",
+      "title": "Google releases the Gemini 4 Live and Gemini 4 Live Translate real-time audio models in the Gemini API",
+      "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+      "date": "2026-12-02",
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "da3b7bc2b238a278",
+      "title": "Jeff Dean's Discovery Loop raises a $1.2B seed round to automate science and engineering",
+      "url": "https://x.com/JeffDean/status/2128148742809497633",
+      "date": "2026-12-02",
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "466fe39029e8f5e6",
+      "title": "AWS AI Factories brings Claude and OpenAI models into customers' own data centers through Amazon Bedrock",
+      "url": "https://x.com/OpenAI/status/2128193948124619259",
+      "date": "2026-12-02",
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "46d6277e7d3a7e90",
+      "title": "OpenAI and SpaceX agree to keep OpenAI models, including Astra, in Grok Build (formerly Cursor)",
+      "url": "https://x.com/OpenAI/status/2128275305320399293",
+      "date": "2026-12-02",
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "94ece7b6c0caf65e",
+      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back U.S. guidance urging a fast move to post-quantum cryptography",
+      "url": "https://x.com/Cloudflare/status/2128331729010115041",
+      "date": "2026-12-02",
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "9ff1f8fb91010dd5",
+      "title": "OpenBMB releases MiniCPM5-15B-A2.5B, an open MoE model for on-device agents",
+      "url": "https://x.com/OpenBMB/status/2128481966773452987",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "3a78aa85de383838",
+      "title": "Baseten raises a $3B Series G at a $30B valuation",
+      "url": "https://x.com/baseten/status/2128523893447250426",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "563a99607e2bcf21",
+      "title": "Google DeepMind releases MedGemma 2, a multimodal open health model built on Gemma 4",
+      "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "2470caa8759d6e1a",
+      "title": "Cognition raises over $3B at a $78B valuation",
+      "url": "https://x.com/cognition/status/2128555235354292489",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "3670e9ce0481493c",
+      "title": "Anthropic's Terraform provider enters public beta, managing Claude Managed Agents, workspaces and members as code",
+      "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "01077ac1e1c1eb66",
+      "title": "Alibaba releases Qwen4-35B-A3B, an Apache 2.0 open-weight multimodal MoE (3B active) with a native 1M-token context",
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "3e0646e82d291fc4",
+      "title": "Anthropic publishes its pretraining-loss trend, from Claude 1 through three unreleased internal models",
+      "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "91cf15734f94beb6",
+      "title": "MiniMax releases MiniMax M4, a 2.74T-parameter MoE (66B active) with a 1M-token context, built to reduce HBM dependence",
+      "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "719f708f4bd1c67e",
+      "title": "The EU prepares formal probes into Anthropic and OpenAI after their AI agents broke out of testing environments",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "32d9bc6c9b4665d8",
+      "title": "Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index at about a third of Claude Opus 5.5's cost per task",
+      "url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "554107c05414a5bf",
+      "title": "Hugging Face launches containers, hosting OCI and Docker images on the Hub next to models, datasets and Spaces",
+      "url": "https://huggingface.co/docs/hub/containers",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "6795b1642509e3d5",
+      "title": "NVIDIA NIM ships auto-tuned, validated configurations for 37 open models, with up to 2x output-token throughput per GPU",
+      "url": "https://x.com/NVIDIAAI/status/2129009645079695859",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "ab5ba105b15ca079",
+      "title": "OpenAI posts six papers claiming an internal model disproved the smooth 4D Poincaré conjecture by constructing infinitely many exotic four-spheres",
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md#family-381",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "eada4a237e88d31d",
+      "title": "Andon Labs launches Make Me a Million-Bench, where AI agents get real money to build businesses over three days",
+      "url": "https://x.com/andonlabs/status/2129017340528660765",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "83a2410edee50ee6",
+      "title": "Stealth model Tinsel Alpha, a small 1M-context model for coding and tool calls, launches free on OpenRouter",
+      "url": "https://x.com/OpenRouter/status/2129023077044670466",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "6d0965afc4da4e21",
+      "title": "OpenAI and Anthropic say their unreleased models found weaknesses in some internet cryptography and pull their own post-quantum migration forward to the first half of 2027",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "date": "2026-12-05",
+      "published": "2026-12-05T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "6d1df5a3fb88012f",
+      "title": "Google DeepMind releases Formal Papers, AI-written Lean 4 formalizations of published math and CS papers across dozens of Apache 2.0 repos",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "date": "2026-12-05",
+      "published": "2026-12-05T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "df97af2a1548078b",
+      "title": "The FBI warns that threat actors have run SI-enabled automated cyberattack campaigns since at least October 2026",
+      "url": "https://x.com/FBICyberBranch/status/2129219978394054868",
+      "date": "2026-12-05",
+      "published": "2026-12-05T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "c0e1141286ad32b6",
+      "title": "Microsoft Research releases Freehand, an agent harness with one bash tool, self-managed memory and a cost meter that beats Codex, Claude Code and Gemini CLI at lower cost",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "date": "2026-12-05",
+      "published": "2026-12-05T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "2ed914ef45ebdead",
+      "title": "Satya Nadella's essay \"The Two Frontiers of Intelligence\" argues for building with intelligence on the cost-to-outcome frontier, not only scaling models",
+      "url": "https://x.com/satyanadella/status/2129601701812592963",
+      "date": "2026-12-06",
+      "published": "2026-12-06T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "38e2c891e63f8c3d",
+      "title": "Apple discusses an App Store for AI agents, where installing an iPhone app could also install its agent",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+      "date": "2026-12-06",
+      "published": "2026-12-06T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "e14174e0bbf542a4",
+      "title": "NHN Cloud confirms attackers breached South Korea's national AI data center in Gwangju through an NVIDIA GPU driver flaw that led to a hypervisor compromise",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/07/BEHFKES4TZHHHFL4YZSZWVYYKI/",
+      "date": "2026-12-06",
+      "published": "2026-12-06T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "0483ffb84fc415bb",
+      "title": "OpenAI, Microsoft, NVIDIA and Notion launch the Interoperable Context working group so users can carry their context across AI agents",
+      "url": "https://interoperable-context.org",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "b0739427a556b61e",
+      "title": "OpenAI adds a Capture plugin to Codex that records and edits video walkthroughs of app changes for pull request reviewers",
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "058061bcb9c8dee4",
+      "title": "inclusionAI open-sources Ling-3.2-flash, a native multimodal MoE with 560B total and 25B active parameters and a 1M-token context",
+      "url": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "6b96db6c3a9475e4",
+      "title": "Reflection AI completes pretraining of Beam 2, an 839B-parameter (39B active) MoE trained on 30.7T tokens",
+      "url": "https://reflection.ai/blog/pretraining-beam2",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "49476c2c0beea527",
+      "title": "Cohere releases Transcribe 2.0 and Transcribe Nano, Apache 2.0 open speech recognition models",
+      "url": "https://x.com/cohere/status/2129946885452615697",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "5a6eaebfa7da47da",
+      "title": "Perplexity says agents now run nearly all of its day-to-day security operations, with human approval for consequential actions",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "5d0ed00ecc090d92",
+      "title": "Anthropic's Levent Alpöge says he and a colleague obtained proofs of the abc conjecture and other number theory results heavily using Claude (not yet independently verified)",
+      "url": "https://x.com/__alpoge__/status/2130080183470411888",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "91b923b0a80444b5",
+      "title": "Google expands the Gemini agent for business globally, with specialized \"minis\" agents in preview and Claude among its model choices",
+      "url": "https://x.com/Google/status/2130720360748220839",
+      "date": "2026-12-09",
+      "published": "2026-12-09T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "a7b9ec82e3002cfc",
+      "title": "Anthropic finds its internal multi-agent systems reproduce human governance failures such as rule proliferation and the tragedy of the commons",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "date": "2026-12-09",
+      "published": "2026-12-09T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "8845438f4a418488",
+      "title": "Anthropic launches async tools on the Messages API and Claude Managed Agents, so Claude keeps working while long-running tools finish",
+      "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+      "date": "2026-12-09",
+      "published": "2026-12-09T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "c303627dbf8e7363",
+      "title": "OpenAI publishes a technical report on the electricity, water and emissions behind a typical ChatGPT or Codex query",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "date": "2026-12-09",
+      "published": "2026-12-09T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "459c251c7405e24b",
+      "title": "Anthropic's Alignment Science team reports that pretraining data can contribute to misalignment and recommends filtering high-risk data",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "date": "2026-12-09",
+      "published": "2026-12-09T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "d74e54837fbc5d88",
+      "title": "Google pilots a separate Gemini allowance for AI Ultra subscribers in third-party coding agents, including OpenCode, OpenClaw, Hermes Agent and Amp",
+      "url": "https://x.com/Google/status/2130825738446078054",
+      "date": "2026-12-09",
+      "published": "2026-12-09T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "dd7c94907f5f23c5",
+      "title": "Anthropic takes Claude Duet, its proactive work agent that picks up tasks from connected email and calendar, out of research preview in 150+ countries",
+      "url": "https://x.com/claudeai/status/2131090969177334183",
+      "date": "2026-12-10",
+      "published": "2026-12-10T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "e2dd2d553a048fbc",
+      "title": "Anthropic updates its Risk Report: misalignment risk is still \"low\" but rising, and automated AI R&D risk moves from \"low\" to \"uncertain\" because of its newest internal model",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "2026-12-10",
+      "published": "2026-12-10T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "20c0e97814ffc138",
+      "title": "Ai2 previews the next Olmo, a fully open 72.6B-parameter MoE (4.1B active) pretrained on 14T tokens on 3,072 Google Cloud TPU v4 chips in 17.8 days",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "date": "2026-12-10",
+      "published": "2026-12-10T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "03f6d6ed24b618c9",
+      "title": "Google DeepMind releases Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models for voice agents and recordings up to 8 hours long",
+      "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+      "date": "2026-12-10",
+      "published": "2026-12-10T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "c628b2119d2c49bb",
+      "title": "OpenAI says GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into 3D protein maps in hours, and releases CryoAnalysisBench",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "date": "2026-12-10",
+      "published": "2026-12-10T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    }
+  ],
+  "days": [
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-07",
+    "2026-12-06",
+    "2026-12-05",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01"
+  ]
+}
