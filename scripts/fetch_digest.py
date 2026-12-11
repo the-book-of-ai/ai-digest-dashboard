@@ -54,6 +54,8 @@ def parse_breaking_news(text, year, month):
         if not match:
             continue
         title, url, month_abbr, day = match.groups()
+        if list(calendar.month_abbr).index(month_abbr) != month:
+            continue
         date = datetime(year, month, int(day)).date().isoformat()
         items.append(
             {
