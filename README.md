@@ -6,7 +6,7 @@ Jekyll and Minimal Mistakes, published on GitHub Pages. It follows the design of
 
 ## How it works
 
-1. `.github/workflows/update-dashboard.yml` runs every hour (and on push to `main`).
+1. `.github/workflows/jekyll.yml` runs every hour (and on push to `main`).
 2. `scripts/fetch_news.py` downloads the feed list,
    [`digest/_ai-digest-feed.qmd`](https://github.com/the-book-of-ai/source/blob/main/digest/_ai-digest-feed.qmd)
    in the `source` repo. Every `http(s)` URL in it is a feed source.
