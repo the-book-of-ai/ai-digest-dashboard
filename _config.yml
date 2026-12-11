@@ -1,0 +1,58 @@
+title: AI News Digest
+description: >-
+  Daily dashboard of AI news from the feeds listed in the Book of AI.
+  (Today and publish times use America/Los_Angeles.)
+url: https://the-book-of-ai.github.io
+baseurl: /ai-digest-dashboard
+repository: the-book-of-ai/ai-digest-dashboard
+timezone: America/Los_Angeles
+locale: en-US
+
+# Pinned so a future theme release does not change the build without a review.
+# Light skin. Dark mode loads assets/css/dark.scss (Catppuccin Mocha).
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+minimal_mistakes_skin: catppuccin_latte
+plugins:
+  - jekyll-include-cache
+  - jekyll-remote-theme
+
+atom_feed:
+  hide: true
+search: false
+author_profile: false
+author:
+  name: The Book of AI
+  url: https://github.com/the-book-of-ai
+
+footer:
+  links:
+    - label: Feed list
+      icon: fas fa-rss
+      url: https://github.com/the-book-of-ai/source/blob/main/digest/_ai-digest-feed.qmd
+    - label: GitHub
+      icon: fab fa-github
+      url: https://github.com/the-book-of-ai/ai-digest-dashboard
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: false
+      classes:
+        - wide
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - tests
+  - vendor
+  - README.md
+  - LICENSE
+  - AGENTS.md
+  - CHANGELOG.md
+  - .github
+  - node_modules
+  - source

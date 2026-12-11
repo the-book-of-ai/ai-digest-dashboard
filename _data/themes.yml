@@ -1,0 +1,88 @@
+- name: Models
+  keywords:
+    - model
+    - models
+    - llm
+    - llms
+    - gpt
+    - gemini
+    - claude
+    - llama
+    - frontier model
+    - foundation model
+
+- name: Agents
+  keywords:
+    - agent
+    - agents
+    - agentic
+    - autonomous
+    - mcp
+    - model context protocol
+
+- name: Coding
+  keywords:
+    - coding
+    - code
+    - developer
+    - software engineering
+    - vibe coding
+    - copilot
+
+- name: Open Source
+  keywords:
+    - open source
+    - open weights
+    - open model
+    - open data
+    - hugging face
+    - olmo
+    - nemotron
+
+- name: Research
+  keywords:
+    - research
+    - paper
+    - papers
+    - benchmark
+    - benchmarks
+    - eval
+    - evals
+    - evaluation
+    - neurips
+
+- name: Infra
+  keywords:
+    - inference
+    - training
+    - serving
+    - gpu
+    - gpus
+    - tpu
+    - tpus
+    - hardware
+    - nvidia
+    - cluster
+    - data center
+
+- name: Policy
+  keywords:
+    - policy
+    - regulation
+    - regulations
+    - safety
+    - security
+    - law
+    - governance
+
+- name: Multimodal
+  keywords:
+    - image
+    - images
+    - video
+    - audio
+    - speech
+    - multimodal
+    - diffusion
+    - robot
+    - robotics
