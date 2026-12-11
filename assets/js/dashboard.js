@@ -411,6 +411,15 @@
 
   function renderHealth() {
     var sources = (indexData && indexData.sources) || [];
+    if (digestData) {
+      sources = sources.concat([{
+        name: "Book of AI Digest (JSON)",
+        feed_url: dataUrl("digest/latest.json"),
+        status: "ok",
+        items: digestData.items.length,
+        label: " — " + digestData.items.length + " items across " + digestData.days.length + " days",
+      }]);
+    }
     el.healthList.textContent = "";
     var bad = sources.filter(function (s) { return s.status === "error"; });
     el.healthSummary.textContent = sources.length
@@ -421,9 +430,9 @@
       var a = node("a", "", s.name || s.feed_url);
       a.href = safeUrl(s.feed_url);
       li.appendChild(a);
-      var label = s.status === "error" ? " — error: " + (s.error || "unknown")
+      var label = s.label || (s.status === "error" ? " — error: " + (s.error || "unknown")
         : s.status === "empty" ? " — no new items in the last week"
-        : " — " + s.items + " new this run";
+        : " — " + s.items + " new this run");
       var tail = node("span", s.status === "error" ? "source-error" : "", label);
       li.appendChild(tail);
       el.healthList.appendChild(li);
