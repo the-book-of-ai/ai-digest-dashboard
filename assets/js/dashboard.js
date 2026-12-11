@@ -25,6 +25,7 @@
     jump: document.getElementById("day-jump"),
     form: document.getElementById("dashboard-search"),
     query: document.getElementById("search-query"),
+    all: document.getElementById("search-all"),
     clear: document.getElementById("search-clear"),
     summary: document.getElementById("day-summary"),
     grid: document.getElementById("item-grid"),
@@ -39,6 +40,10 @@
   var searchData = null;
   var digestData = null;
   var currentDate = null;
+  var searchAll = true;
+  var dayItems = null;
+  var dayItemsDate = null;
+  var dayLoadToken = 0;
   var requestToken = 0;
   var shown = PAGE_SIZE;
   var debounce = null;
@@ -278,6 +283,7 @@
     var params = new URLSearchParams();
     if (currentDate && currentDate !== todayISO()) params.set("date", currentDate);
     if (f.q) params.set("q", f.q);
+    if (!searchAll) params.set("scope", "day");
     var qs = params.toString();
     var next = window.location.pathname + (qs ? "?" + qs : "");
     if (next !== window.location.pathname + window.location.search) {
@@ -291,7 +297,7 @@
     var days = navDays();
     var today = todayISO();
     el.kicker.textContent = searching() ? "Search" : kickerFor(currentDate);
-    el.date.textContent = searching() ? "All stored days" : formatLong(currentDate);
+    el.date.textContent = searching() ? (searchAll ? "All stored days" : formatLong(currentDate)) : formatLong(currentDate);
     el.prev.disabled = currentDate <= days[days.length - 1];
     el.next.disabled = currentDate >= days[0];
     el.today.disabled = currentDate === today;
@@ -299,6 +305,7 @@
     else el.today.removeAttribute("aria-current");
     el.jump.value = currentDate;
     el.clear.hidden = !searching();
+    el.all.setAttribute("aria-pressed", searchAll ? "true" : "false");
     renderDigest(currentDate);
   }
 
@@ -310,26 +317,59 @@
   }
 
   function showSearch() {
-    if (!searchData) {
-      el.summary.textContent = "Loading search index…";
+    var f = filters();
+    if (searchAll) {
+      if (!searchData) {
+        el.summary.textContent = "Loading search index…";
+        return;
+      }
+      var items = searchData.items.concat(digestItems(null));
+      var hits = items.filter(function (item) { return matches(item, f); });
+      el.summary.textContent = hits.length + (hits.length === 1 ? " item" : " items") + " match across all days.";
+      showMessage("");
+      setBusy(false);
+      render(hits, { showDate: true, emptyText: "No items match. Try fewer words or clear the search." });
       return;
     }
-    var f = filters();
-    var items = searchData.items.concat(digestItems(null));
-    var hits = items.filter(function (item) { return matches(item, f); });
-    el.summary.textContent = hits.length + (hits.length === 1 ? " item" : " items") + " match.";
+    var token = ++dayLoadToken;
+    var requestedDate = currentDate;
+    var finish = function (items) {
+      if (token !== dayLoadToken || !searching() || searchAll || currentDate !== requestedDate) return;
+      var hits = items.filter(function (item) { return matches(item, f); });
+      el.summary.textContent = hits.length + (hits.length === 1 ? " item" : " items") + " match on " + formatLong(requestedDate) + ".";
+      showMessage("");
+      setBusy(false);
+      render(hits, { showDate: false, emptyText: "No items match on this day. Try fewer words or turn on All." });
+    };
+    if (dayItemsDate === requestedDate && dayItems) {
+      finish(dayItems);
+      return;
+    }
+    el.summary.textContent = "Loading " + formatLong(requestedDate) + "…";
+    setBusy(true);
     showMessage("");
-    setBusy(false);
-    render(hits, { showDate: true, emptyText: "No items match. Try fewer words or clear the search." });
+    fetchJSON("days/" + requestedDate + ".json").then(function (data) {
+      dayItems = data.items;
+      dayItemsDate = requestedDate;
+      finish(data.items);
+    }).catch(function () {
+      if (token !== dayLoadToken) return;
+      setBusy(false);
+      showMessage("Could not load this day for search.", true);
+      el.summary.textContent = "Search unavailable.";
+    });
   }
 
   function showDay(date) {
     var token = ++requestToken;
+    var dayToken = ++dayLoadToken;
     setBusy(true);
     el.summary.textContent = "Loading…";
     return fetchJSON("days/" + date + ".json").then(function (payload) {
       if (token !== requestToken) return;
       var items = Array.isArray(payload.items) ? payload.items : [];
+      dayItems = items;
+      dayItemsDate = date;
       el.summary.textContent = items.length + (items.length === 1 ? " item" : " items") +
         " on " + formatLong(date) + ".";
       showMessage("");
@@ -436,6 +476,7 @@
     var date = params.get("date");
     currentDate = clampDate(date && isISODate(date) ? date : todayISO());
     el.query.value = params.get("q") || "";
+    searchAll = params.get("scope") !== "day";
   }
 
   function bind() {
@@ -444,12 +485,18 @@
     el.today.addEventListener("click", function () { goTo(todayISO()); });
     el.jump.addEventListener("change", function () { goTo(el.jump.value); });
     el.form.addEventListener("submit", function (e) { e.preventDefault(); shown = PAGE_SIZE; refresh(); });
+    el.all.addEventListener("click", function () {
+      searchAll = !searchAll;
+      shown = PAGE_SIZE;
+      refresh();
+    });
     el.query.addEventListener("input", function () {
       clearTimeout(debounce);
       debounce = setTimeout(function () { shown = PAGE_SIZE; refresh(); }, 150);
     });
     el.clear.addEventListener("click", function () {
       el.query.value = "";
+      searchAll = true;
       shown = PAGE_SIZE;
       refresh();
     });
