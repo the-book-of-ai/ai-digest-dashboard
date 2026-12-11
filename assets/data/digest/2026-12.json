@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/2026-12-December-digest.qmd",
-  "generated_at": "2026-12-11T22:37:25+00:00",
+  "generated_at": "2026-12-11T22:47:48+00:00",
   "items": [
     {
       "id": "11c4e45c48d0b1e5",
@@ -533,9 +533,40 @@
       "source": "Book of AI",
       "summary": "",
       "kind": "breaking"
+    },
+    {
+      "id": "794fe3a92423db78",
+      "title": "OpenAI releases GPT-6.3 Astra, its new flagship model, which perceives audio and video natively and can work on a single request for hours in \"persistent mode\"",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-11",
+      "published": "2026-12-11T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "10aa017ccb668b9d",
+      "title": "Meta introduces PSIVal, a benchmark that tests personal agents on simulated months of real-life tasks; its strongest Muse model barely passes one run in four",
+      "url": "https://research.meta.ai/blog/psival",
+      "date": "2026-12-11",
+      "published": "2026-12-11T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "1af4548f91e73158",
+      "title": "Nvidia says it will retain ownership of the Vera Rubin systems it supplies to regional cloud providers, to track their use and stop chip diversion to China",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "date": "2026-12-10",
+      "published": "2026-12-10T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
     }
   ],
   "days": [
+    "2026-12-11",
     "2026-12-10",
     "2026-12-09",
     "2026-12-07",
