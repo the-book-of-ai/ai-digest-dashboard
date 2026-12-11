@@ -468,3 +468,16 @@
   flex-wrap: wrap;
   gap: 0.3rem;
 }
+
+.breaking-news {
+  margin: 1rem 0 1.5rem;
+
+  &__title {
+    margin: 0 0 0.5rem;
+    font-size: 1.15rem;
+  }
+
+  &__list {
+    padding-left: 1.25rem;
+  }
+}

@@ -58,6 +58,11 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python scripts/fetch_news.py
 
+      - name: Fetch monthly digest breaking news
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python scripts/fetch_digest.py
+
       - name: Commit feed data
         id: feed
         run: bash scripts/publish_feed_data.sh "${GITHUB_REF_NAME}"

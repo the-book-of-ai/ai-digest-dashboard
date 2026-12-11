@@ -65,6 +65,7 @@ regenerate() {
   git rebase --abort >/dev/null 2>&1 || true
   git reset --hard "${remote}/${branch}"
   python3 scripts/fetch_news.py
+  python3 scripts/fetch_digest.py
   commit_if_needed
 }
 
