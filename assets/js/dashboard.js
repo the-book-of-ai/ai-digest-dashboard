@@ -25,8 +25,6 @@
     jump: document.getElementById("day-jump"),
     form: document.getElementById("dashboard-search"),
     query: document.getElementById("search-query"),
-    theme: document.getElementById("theme-filter"),
-    kind: document.getElementById("kind-filter"),
     clear: document.getElementById("search-clear"),
     summary: document.getElementById("day-summary"),
     grid: document.getElementById("item-grid"),
@@ -227,19 +225,14 @@
   function filters() {
     return {
       q: (el.query.value || "").trim(),
-      theme: el.theme.value,
-      kind: el.kind.value,
     };
   }
 
   function searching() {
-    var f = filters();
-    return !!(f.q || f.theme || f.kind);
+    return !!filters().q;
   }
 
   function matches(item, f) {
-    if (f.theme && (item.themes || []).indexOf(f.theme) === -1) return false;
-    if (f.kind && (item.kind || "article") !== f.kind) return false;
     if (f.q) {
       var hay = ((item.title || "") + " " + (item.source || "") + " " + (item.summary || "")).toLowerCase();
       var words = f.q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -255,8 +248,6 @@
     var params = new URLSearchParams();
     if (currentDate && currentDate !== todayISO()) params.set("date", currentDate);
     if (f.q) params.set("q", f.q);
-    if (f.theme) params.set("theme", f.theme);
-    if (f.kind) params.set("kind", f.kind);
     var qs = params.toString();
     var next = window.location.pathname + (qs ? "?" + qs : "");
     if (next !== window.location.pathname + window.location.search) {
@@ -340,8 +331,6 @@
     shown = PAGE_SIZE;
     if (searching()) {
       el.query.value = "";
-      el.theme.value = "";
-      el.kind.value = "";
     }
     refresh();
   }
@@ -408,12 +397,6 @@
       o.value = day;
       el.jump.appendChild(o);
     });
-    var themes = (searchData && searchData.themes) || [];
-    themes.forEach(function (name) {
-      var o = node("option", "", name);
-      o.value = name;
-      el.theme.appendChild(o);
-    });
   }
 
   function readUrl() {
@@ -421,13 +404,6 @@
     var date = params.get("date");
     currentDate = clampDate(date && isISODate(date) ? date : todayISO());
     el.query.value = params.get("q") || "";
-    var theme = params.get("theme") || "";
-    if (theme) {
-      var known = Array.prototype.some.call(el.theme.options, function (o) { return o.value === theme; });
-      el.theme.value = known ? theme : "";
-    }
-    var kind = params.get("kind") || "";
-    el.kind.value = kind === "podcast" || kind === "article" ? kind : "";
   }
 
   function bind() {
@@ -440,12 +416,8 @@
       clearTimeout(debounce);
       debounce = setTimeout(function () { shown = PAGE_SIZE; refresh(); }, 150);
     });
-    el.theme.addEventListener("change", function () { shown = PAGE_SIZE; refresh(); });
-    el.kind.addEventListener("change", function () { shown = PAGE_SIZE; refresh(); });
     el.clear.addEventListener("click", function () {
       el.query.value = "";
-      el.theme.value = "";
-      el.kind.value = "";
       shown = PAGE_SIZE;
       refresh();
     });

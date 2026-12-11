@@ -38,7 +38,6 @@ classes:
         <ul>
           <li><strong>Browse by day:</strong> Choose a stored day or use the day buttons.</li>
           <li><strong>Search:</strong> Type keywords. Every word must appear in the title, source, or summary. Search covers all stored days.</li>
-          <li><strong>Filter:</strong> Pick a theme or choose articles or podcasts to narrow results.</li>
         </ul>
       </details>
     </div>
@@ -46,14 +45,6 @@ classes:
       <div class="dashboard-search__input">
         <input id="search-query" type="search" placeholder="Search titles, sources, or summaries" autocomplete="off">
       </div>
-      <select id="theme-filter" class="dashboard-theme-filter" aria-label="Filter by theme">
-        <option value="">All themes</option>
-      </select>
-      <select id="kind-filter" class="dashboard-theme-filter" aria-label="Filter by type">
-        <option value="">Articles and podcasts</option>
-        <option value="article">Articles</option>
-        <option value="podcast">Podcasts</option>
-      </select>
       <button type="button" class="btn btn--light-outline" id="search-clear" hidden>Clear</button>
     </div>
   </form>
@@ -68,8 +59,6 @@ classes:
   </div>
   <div id="dashboard-message"></div>
   <p id="updated-at" class="dashboard-updated"></p>
-  <p class="dashboard-timezone"><strong>Today</strong> and every publish time on this page use <strong>America/Los_Angeles</strong>.</p>
-  <p class="dashboard-source">Feed list: <a href="https://github.com/the-book-of-ai/source/blob/main/digest/_ai-digest-feed.qmd">_ai-digest-feed.qmd</a>.</p>
 
   <details id="source-health" class="dashboard-health">
     <summary id="source-summary">News sources</summary>
