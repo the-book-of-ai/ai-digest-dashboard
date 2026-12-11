@@ -1,0 +1,41 @@
+{
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-11T21:47:00+00:00",
+  "today": "2026-12-11",
+  "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/_ai-digest-feed.qmd",
+  "sources": [
+    {
+      "name": "Latent Space",
+      "feed_url": "https://latent.space/feeds/all.xml",
+      "feed_title": "Latent Space",
+      "status": "ok",
+      "items": 11,
+      "error": null
+    },
+    {
+      "name": "news.kabyik.dev",
+      "feed_url": "https://news.kabyik.dev/",
+      "feed_title": null,
+      "status": "error",
+      "items": 0,
+      "error": "invalid XML: not well-formed (invalid token): line 8, column 67; no RSS/Atom link found on the page"
+    },
+    {
+      "name": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "feed_title": "Hugging Face - Blog",
+      "status": "ok",
+      "items": 13,
+      "error": null
+    }
+  ],
+  "days": [
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-06",
+    "2026-12-05",
+    "2026-12-04"
+  ]
+}

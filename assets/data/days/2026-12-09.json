@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-09",
+  "timezone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "bd5d7f446e655410",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-10T04:44:23+00:00",
+      "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "kind": "article",
+      "category": "ainews: weekday roundups"
+    },
+    {
+      "id": "eb83827237a23efb",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-10T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "7a1a1b4f15f6523a",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-10T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "6ae34340c61d620c",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-10T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "a841ee6150cca548",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-09T19:14:53+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "7f78bfd47cf0346e",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-09T17:04:49+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "ea61ba989361dc0c",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-09T12:07:44+00:00",
+      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "kind": "article",
+      "category": "ainews: weekday roundups"
+    }
+  ]
+}

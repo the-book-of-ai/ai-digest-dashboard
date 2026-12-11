@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-10",
+  "timezone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "a25edb290ed8729b",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-11T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "457ba31e597e5577",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-11T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "26d2d06a9cc224dd",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-10T21:51:50+00:00",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "image": "https://i.ytimg.com/vi/BSh9_j5MtOA/maxresdefault.jpg",
+      "kind": "podcast"
+    },
+    {
+      "id": "c194c225152f679b",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-10T19:15:09+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "2c8bd187cd2e709e",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-10T15:05:52+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "f8c79a3ace730863",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-10T14:00:00+00:00",
+      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/c2d2a8ca-0e5c-4db1-8d0b-e7a58f190048/decision-models-feature.png?t=1796853088",
+      "kind": "article"
+    },
+    {
+      "id": "194a84553f905d69",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-10T09:18:08+00:00",
+      "kind": "article"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "timezone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "d303a7da01587a01",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-07T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "edabc135bb8b14f7",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-06T21:52:58+00:00",
+      "summary": "A systems thinking approach to AI Engineering",
+      "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d371f672-a7d9-45f1-995c-b893322d8e52/image.png?t=1796589219",
+      "kind": "article"
+    }
+  ]
+}

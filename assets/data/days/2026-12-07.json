@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "b5ccb3c15df19e6c",
+      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-08T04:26:52+00:00",
+      "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "kind": "article",
+      "category": "ainews: weekday roundups"
+    },
+    {
+      "id": "0f5b27ca56df6c69",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-08T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "554d1d0d6499db8b",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-07T22:44:03+00:00",
+      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "image": "https://i.ytimg.com/vi/Ra9R_egIXLQ/maxresdefault.jpg",
+      "kind": "podcast"
+    }
+  ]
+}

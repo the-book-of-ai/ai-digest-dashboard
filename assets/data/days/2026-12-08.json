@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-08",
+  "timezone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "f761f83bcb248d39",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-09T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "a110e866e92acc1d",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-08T16:00:00+00:00",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "image": "https://i.ytimg.com/vi/RgKcyG61-3Y/maxresdefault.jpg",
+      "kind": "podcast"
+    },
+    {
+      "id": "36da8cc539a3cc87",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "source": "Latent Space",
+      "source_url": "https://latent.space/feeds/all.xml",
+      "published": "2026-12-08T15:00:00+00:00",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d0e5076b-740d-4d62-9cf1-a799bbf5c00a/time-travel-feature3.png?t=1796655540",
+      "kind": "article"
+    }
+  ]
+}
