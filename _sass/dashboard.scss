@@ -1,0 +1,470 @@
+// News card grid. Colors inherit the active Minimal Mistakes skin so the
+// same rules stay readable on Catppuccin Latte and Catppuccin Mocha.
+
+@media (min-width: 1024px) {
+  .layout--single.wide .page {
+    width: 100%;
+    padding-inline-end: 0;
+  }
+}
+
+.dashboard-toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.85rem;
+  margin: 0.35rem 0 1rem;
+}
+
+.dashboard-day {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+  width: 100%;
+}
+
+.masthead--dashboard .masthead__inner-wrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  max-width: none;
+}
+
+.masthead--dashboard .masthead__menu {
+  float: none;
+  flex: 1 1 7rem;
+  min-width: 0;
+  width: auto;
+}
+
+.dashboard-nav-buttons {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem;
+  width: max-content;
+  max-width: 100%;
+
+  .btn {
+    margin: 0;
+    white-space: nowrap;
+  }
+}
+
+.page__content #current-date {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
+.page__content .dashboard-kicker {
+  margin: 0;
+  flex: 0 1 auto;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.dashboard-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem 1rem;
+}
+
+.dashboard-search {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0.35rem 0;
+
+  label {
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  input {
+    min-width: 0;
+    width: 100%;
+    padding: 0.45rem 3rem 0.45rem 0.65rem;
+    color: inherit;
+    background: transparent;
+    border: 1px solid rgba(128, 128, 128, 0.6);
+    border-radius: 0.35rem;
+  }
+
+  input::-webkit-search-cancel-button {
+    display: none;
+  }
+}
+
+.dashboard-search__heading {
+  display: grid;
+
+  > label,
+  > details {
+    grid-area: 1 / 1;
+  }
+
+  > label {
+    align-self: start;
+    justify-self: start;
+    z-index: 1;
+  }
+}
+
+.dashboard-search__help {
+  font-size: 0.85rem;
+
+  summary {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    width: fit-content;
+    margin-left: auto;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  summary span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.2rem;
+    height: 1.2rem;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font-weight: 700;
+  }
+
+  ul {
+    margin: 0.5rem 0;
+    padding-left: 1.25rem;
+  }
+
+  li + li {
+    margin-top: 0.25rem;
+  }
+}
+
+.dashboard-search__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .btn,
+  input,
+  select {
+    box-sizing: border-box;
+    height: 2.5rem;
+  }
+}
+
+.dashboard-search [hidden] {
+  display: none;
+}
+
+.dashboard-search__scope {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.dashboard-search__input {
+  position: relative;
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.dashboard-search__regex {
+  position: absolute;
+  inset-inline-end: 0.35rem;
+  top: 50%;
+  transform: translateY(-50%);
+  min-width: 2rem;
+  padding: 0.2rem 0.35rem;
+  border: 1px solid transparent;
+  border-radius: 0.25rem;
+  color: inherit;
+  background: transparent;
+  font-weight: 700;
+  cursor: pointer;
+
+  &[aria-pressed="true"] {
+    border-color: currentColor;
+    background: rgba(128, 128, 128, 0.2);
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}
+
+.dashboard-theme-filter {
+  min-width: 10rem;
+  max-width: 100%;
+  padding: 0.45rem 0.65rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid rgba(128, 128, 128, 0.6);
+  border-radius: 0.35rem;
+}
+
+.dashboard-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+
+  select {
+    min-width: 16rem;
+    padding: 0.4rem 0.5rem;
+    color: inherit;
+    background: transparent;
+    border: 1px solid rgba(128, 128, 128, 0.6);
+    border-radius: 0.35rem;
+  }
+}
+
+.dashboard-appearance {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.25rem;
+  margin-inline-start: auto;
+  min-width: 0;
+
+  .btn {
+    margin: 0;
+    white-space: nowrap;
+    line-height: 1.2;
+    padding: 0.25rem 0.55rem;
+    font-size: 0.75rem;
+  }
+
+  .btn.btn--light-outline {
+    color: inherit;
+    border-color: currentColor;
+    background: transparent;
+  }
+
+  .btn.btn--light-outline:hover {
+    color: inherit;
+    background: rgba(127, 127, 127, 0.16);
+  }
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.dashboard-summary,
+.dashboard-updated,
+.dashboard-source {
+  margin: 0.35rem 0;
+}
+
+.dashboard-skeleton {
+  pointer-events: none;
+
+  .dashboard-skeleton__line {
+    background: rgba(128, 128, 128, 0.2);
+    animation: dashboard-pulse 1.5s ease-in-out infinite;
+  }
+}
+
+.dashboard-skeleton__line {
+  display: block;
+  width: 85%;
+  height: 0.9rem;
+  border-radius: 0.25rem;
+}
+
+.dashboard-skeleton__line--short {
+  width: 55%;
+}
+
+@keyframes dashboard-pulse {
+  50% { opacity: 0.45; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-skeleton .dashboard-skeleton__line {
+    animation: none;
+  }
+}
+
+.dashboard-empty {
+  margin: 1rem 0;
+}
+
+.dashboard-empty p {
+  margin: 0.75rem 0 0;
+}
+
+.dashboard-more {
+  margin: 0 0 1.5rem;
+}
+
+.dashboard-health {
+  margin-top: 1.5rem;
+
+  ul {
+    padding-left: 1.2rem;
+  }
+
+  li {
+    margin-bottom: 0.35rem;
+  }
+}
+
+.source-error {
+  font-weight: 700;
+}
+
+@media (max-width: 40rem) {
+  .dashboard-nav-buttons {
+    width: 100%;
+    gap: 0.35rem;
+
+    .btn {
+      flex: 1 1 0;
+      min-width: 0;
+      padding: 0.45rem 0.35rem;
+      font-size: clamp(0.7rem, 3.2vw, 0.875rem);
+      line-height: 1.2;
+    }
+  }
+
+  .dashboard-field select {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+  gap: 1.15rem;
+  margin: 1.25rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.news-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: rgba(127, 127, 127, 0.08);
+  border: 1px solid rgba(128, 128, 128, 0.45);
+  border-radius: 0.6rem;
+}
+
+.page__content .news-card__link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.page__content .news-card__link:hover .news-card__title,
+.page__content .news-card__link:focus .news-card__title {
+  text-decoration: underline;
+}
+
+.news-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.85rem 0.95rem 1rem;
+}
+
+.news-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.news-card__badge,
+.news-card__tag {
+  padding: 0.05rem 0.45rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.page__content .news-card__title {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.news-card__summary {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  opacity: 0.9;
+}
+
+.news-card__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 0.75rem;
+  margin-top: auto;
+  padding-top: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.news-card__time {
+  opacity: 0.75;
+}
+
+.news-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}

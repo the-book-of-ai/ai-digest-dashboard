@@ -1,0 +1,84 @@
+---
+layout: single
+title: AI News Digest
+excerpt: New posts from the AI news feeds in the Book of AI. Today and publish times use America/Los_Angeles.
+author_profile: false
+classes:
+  - wide
+---
+
+<div id="dashboard" data-baseurl="{{ site.baseurl }}" data-timezone="America/Los_Angeles">
+  <div class="dashboard-appearance" role="group" aria-label="Appearance">
+    <button type="button" class="btn btn--light-outline" data-theme="system">System</button>
+    <button type="button" class="btn btn--light-outline" data-theme="light">Light</button>
+    <button type="button" class="btn btn--light-outline" data-theme="dark">Dark</button>
+  </div>
+  <div class="dashboard-toolbar">
+    <div class="dashboard-day">
+      <p id="day-kicker" class="dashboard-kicker">Today</p>
+      <div class="dashboard-nav-buttons" role="group" aria-label="Choose a day">
+        <button type="button" class="btn btn--primary" id="prev-day">← Yesterday</button>
+        <button type="button" class="btn btn--primary" id="today-day" disabled aria-current="date">Today</button>
+        <button type="button" class="btn btn--primary" id="next-day">Next day →</button>
+      </div>
+      <h2 id="current-date"></h2>
+    </div>
+    <div class="dashboard-tools">
+      <label class="dashboard-field" for="day-jump">Stored days
+        <select id="day-jump"></select>
+      </label>
+    </div>
+  </div>
+
+  <form id="dashboard-search" class="dashboard-search" role="search">
+    <div class="dashboard-search__heading">
+      <label for="search-query">Search dashboard</label>
+      <details class="dashboard-search__help">
+        <summary><span aria-hidden="true">?</span> Search help</summary>
+        <ul>
+          <li><strong>Browse by day:</strong> Choose a stored day or use the day buttons.</li>
+          <li><strong>Search:</strong> Type keywords. Every word must appear in the title, source, or summary. Search covers all stored days.</li>
+          <li><strong>Filter:</strong> Pick a theme or choose articles or podcasts to narrow results.</li>
+        </ul>
+      </details>
+    </div>
+    <div class="dashboard-search__controls">
+      <div class="dashboard-search__input">
+        <input id="search-query" type="search" placeholder="Search titles, sources, or summaries" autocomplete="off">
+      </div>
+      <select id="theme-filter" class="dashboard-theme-filter" aria-label="Filter by theme">
+        <option value="">All themes</option>
+      </select>
+      <select id="kind-filter" class="dashboard-theme-filter" aria-label="Filter by type">
+        <option value="">Articles and podcasts</option>
+        <option value="article">Articles</option>
+        <option value="podcast">Podcasts</option>
+      </select>
+      <button type="button" class="btn btn--light-outline" id="search-clear" hidden>Clear</button>
+    </div>
+  </form>
+
+  <p id="day-summary" class="dashboard-summary" aria-live="polite">Loading…</p>
+  <div id="item-grid" aria-busy="true">
+    <ul class="news-grid dashboard-skeletons" aria-hidden="true">
+      <li class="news-card dashboard-skeleton"><span class="news-card__body"><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line dashboard-skeleton__line--short"></span></span></li>
+      <li class="news-card dashboard-skeleton"><span class="news-card__body"><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line dashboard-skeleton__line--short"></span></span></li>
+      <li class="news-card dashboard-skeleton"><span class="news-card__body"><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line dashboard-skeleton__line--short"></span></span></li>
+    </ul>
+  </div>
+  <div id="dashboard-message"></div>
+  <p id="updated-at" class="dashboard-updated"></p>
+  <p class="dashboard-timezone"><strong>Today</strong> and every publish time on this page use <strong>America/Los_Angeles</strong>.</p>
+  <p class="dashboard-source">Feed list: <a href="https://github.com/the-book-of-ai/source/blob/main/digest/_ai-digest-feed.qmd">_ai-digest-feed.qmd</a>.</p>
+
+  <details id="source-health" class="dashboard-health">
+    <summary id="source-summary">News sources</summary>
+    <ul id="source-list"></ul>
+  </details>
+</div>
+
+<noscript>
+  <p class="notice notice--warning">JavaScript is required to switch days. Per-day JSON is in <code>assets/data/days/</code>.</p>
+</noscript>
+
+<script src="{{ '/assets/js/dashboard.js' | relative_url }}"></script>
