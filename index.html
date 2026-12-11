@@ -37,7 +37,7 @@ classes:
         <summary><span aria-hidden="true">?</span> Search help</summary>
         <ul>
           <li><strong>Browse by day:</strong> Choose a stored day or use the day buttons.</li>
-          <li><strong>Search:</strong> Type keywords. Every word must appear in the title, source, or summary. Search covers all stored days.</li>
+          <li><strong>Search:</strong> Type keywords. Every word must appear in the title, source, or summary. With <strong>All</strong> on, search covers every stored day. Turn it off to search only the selected day.</li>
         </ul>
       </details>
     </div>
@@ -45,6 +45,7 @@ classes:
       <div class="dashboard-search__input">
         <input id="search-query" type="search" placeholder="Search titles, sources, or summaries" autocomplete="off">
       </div>
+      <button type="button" class="btn btn--light-outline" id="search-all" aria-pressed="true">All</button>
       <button type="button" class="btn btn--light-outline" id="search-clear" hidden>Clear</button>
     </div>
   </form>
