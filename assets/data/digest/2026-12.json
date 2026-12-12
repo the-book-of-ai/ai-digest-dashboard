@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/2026-12-December-digest.qmd",
-  "generated_at": "2026-12-11T22:47:48+00:00",
+  "generated_at": "2026-12-12T04:01:34+00:00",
   "items": [
     {
       "id": "11c4e45c48d0b1e5",
@@ -560,6 +560,36 @@
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "date": "2026-12-10",
       "published": "2026-12-10T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "8a79e4c4b555605c",
+      "title": "Thinking Machines releases Inkling 2 Mini Base, the Apache-2.0 base model behind Inkling 2 Mini, for open research into how training shapes model character and alignment",
+      "url": "https://x.com/thinkymachines/status/2131512385060155713",
+      "date": "2026-12-11",
+      "published": "2026-12-11T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "193dcaf73d36d98e",
+      "title": "Google launches Nano Banana 3, its next image generation and editing model, in the Gemini app, Flow and Google AI Studio",
+      "url": "https://x.com/Google/status/2131499014818590834",
+      "date": "2026-12-11",
+      "published": "2026-12-11T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "8b1c8927623d644d",
+      "title": "Linear opens Workbench to any agent: run local agents on your existing subscriptions, connect cloud agents like Codex, Cursor or Devin, or use Linear Code, alongside issues and projects",
+      "url": "https://x.com/linear/status/2131410699670962434",
+      "date": "2026-12-11",
+      "published": "2026-12-11T12:00:00+00:00",
       "source": "Book of AI",
       "summary": "",
       "kind": "breaking"
