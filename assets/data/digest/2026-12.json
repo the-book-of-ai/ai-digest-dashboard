@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/2026-12-December-digest.qmd",
-  "generated_at": "2026-12-12T11:57:03+00:00",
+  "generated_at": "2026-12-13T04:49:46+00:00",
   "items": [
     {
       "id": "11c4e45c48d0b1e5",
@@ -593,9 +593,40 @@
       "source": "Book of AI",
       "summary": "",
       "kind": "breaking"
+    },
+    {
+      "id": "20e5e53bc950e13c",
+      "title": "Google will charge 1.25x the base input rate for Gemini 4 cache writes from January 12, 2027, in exchange for a default 5-minute minimum TTL on the 95% cached-read discount",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "date": "2026-12-11",
+      "published": "2026-12-11T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "139cbdc5d74ecaf0",
+      "title": "Nasdaq confirms Anthropic joins the Nasdaq-100 on December 21, while AI cloud provider CoreWeave is removed",
+      "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+      "date": "2026-12-11",
+      "published": "2026-12-11T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "ab5ba105b15ca079",
+      "title": "OpenAI adds papers to its math repo claiming proofs of Schanuel's conjecture, the abc conjecture and the extended Riemann hypothesis, with Lean formalizations (not yet independently verified)",
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md#family-382",
+      "date": "2026-12-12",
+      "published": "2026-12-12T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
     }
   ],
   "days": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
