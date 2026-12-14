@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/2026-12-December-digest.qmd",
-  "generated_at": "2026-12-13T20:15:02+00:00",
+  "generated_at": "2026-12-14T09:06:39+00:00",
   "items": [
     {
       "id": "11c4e45c48d0b1e5",
@@ -620,6 +620,26 @@
       "url": "https://github.com/openai/math/blob/main/CONTENTS.md#family-382",
       "date": "2026-12-12",
       "published": "2026-12-12T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "103872725f32c116",
+      "title": "NVIDIA open-sources SoloSpec, LoRA adapters that let a model draft its own token blocks for speculative decoding without a separate draft model, with weights for Qwen3.8-27B, Nemotron 3.5 Lightning and DiffusionGemma",
+      "url": "https://nvlabs.github.io/SoloSpec/",
+      "date": "2026-12-11",
+      "published": "2026-12-11T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "3768bd6b26743329",
+      "title": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "date": "2026-12-10",
+      "published": "2026-12-10T12:00:00+00:00",
       "source": "Book of AI",
       "summary": "",
       "kind": "breaking"
