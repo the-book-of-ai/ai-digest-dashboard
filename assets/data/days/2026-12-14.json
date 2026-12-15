@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-14",
+  "timezone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "07e79fe8159a0505",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-14T21:49:44+00:00",
+      "kind": "article"
+    }
+  ]
+}

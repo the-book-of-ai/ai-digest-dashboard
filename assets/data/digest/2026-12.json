@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/2026-12-December-digest.qmd",
-  "generated_at": "2026-12-14T09:06:39+00:00",
+  "generated_at": "2026-12-15T04:12:29+00:00",
   "items": [
     {
       "id": "11c4e45c48d0b1e5",
@@ -643,9 +643,70 @@
       "source": "Book of AI",
       "summary": "",
       "kind": "breaking"
+    },
+    {
+      "id": "6f3be18ab85c3abb",
+      "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed open-weights update with parallel tool calls and stronger computer use",
+      "url": "https://api-docs.deepseek.com/news/news261214",
+      "date": "2026-12-14",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "65e7b41be407c894",
+      "title": "OpenAI launches Skydive in the ChatGPT macOS app, real-time voice-driven computer use it says finishes OSWorld tasks over 5x faster",
+      "url": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "30d64fd140a851e7",
+      "title": "OpenAI says it is not pursuing full recursive self-improvement and will keep AI research under human direction",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-14",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "6c2b806ed5d8fd57",
+      "title": "Google launches the new Gemini agent, one continuous proactive conversation that runs errands across Google apps and the web",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "date": "2026-12-14",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "c8dff9d187173eab",
+      "title": "Meta releases Leanified Hoare Logic, the ProofCert verifier for C and a code-proof agent skill for AI-written proofs of code safety",
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+      "date": "2026-12-14",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "ba177a5b649eb370",
+      "title": "Anthropic adds /eval-builder to Claude Code, turning past bug-fix pull requests into evals for its code review",
+      "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+      "date": "2026-12-14",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
     }
   ],
   "days": [
+    "2026-12-14",
     "2026-12-12",
     "2026-12-11",
     "2026-12-10",

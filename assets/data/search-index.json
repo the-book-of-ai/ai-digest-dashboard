@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:06:38+00:00",
+  "generated_at": "2026-12-15T04:12:28+00:00",
   "themes": [
     "Models",
     "Agents",
@@ -11,6 +11,18 @@
     "Multimodal"
   ],
   "items": [
+    {
+      "id": "07e79fe8159a0505",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Infra"
+      ]
+    },
     {
       "id": "2c8bd187cd2e709e",
       "title": "Training the next Olmo with Google Cloud TPUs",
