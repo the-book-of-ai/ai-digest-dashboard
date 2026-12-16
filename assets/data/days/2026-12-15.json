@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "timezone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "35773b462ed855d7",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-15T18:00:53+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "26f40c66d8e30c80",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-15T15:47:52+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "cbf4e37a62777dec",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-15T15:13:08+00:00",
+      "kind": "article"
+    }
+  ]
+}

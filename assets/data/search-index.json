@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:57:51+00:00",
+  "generated_at": "2026-12-16T03:05:17+00:00",
   "themes": [
     "Models",
     "Agents",
@@ -12,6 +12,43 @@
   ],
   "items": [
     {
+      "id": "35773b462ed855d7",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Models",
+        "Infra"
+      ]
+    },
+    {
+      "id": "cbf4e37a62777dec",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Models"
+      ]
+    },
+    {
+      "id": "26f40c66d8e30c80",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Multimodal"
+      ]
+    },
+    {
       "id": "07e79fe8159a0505",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
       "source": "Hugging Face - Blog",
@@ -21,6 +58,31 @@
       "kind": "article",
       "themes": [
         "Infra"
+      ]
+    },
+    {
+      "id": "b5d5131c77c51de2",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Models",
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "966a65caada7fc97",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-14",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Multimodal"
       ]
     },
     {

@@ -3,6 +3,24 @@
   "timezone": "America/Los_Angeles",
   "items": [
     {
+      "id": "b5d5131c77c51de2",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-15T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "966a65caada7fc97",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-15T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
       "id": "07e79fe8159a0505",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",

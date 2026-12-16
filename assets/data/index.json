@@ -1,7 +1,7 @@
 {
   "timezone": "America/Los_Angeles",
-  "generated_at": "2026-12-15T06:57:51+00:00",
-  "today": "2026-12-14",
+  "generated_at": "2026-12-16T03:05:17+00:00",
+  "today": "2026-12-15",
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/_ai-digest-feed.qmd",
   "sources": [
     {
@@ -9,11 +9,12 @@
       "feed_url": "https://huggingface.co/blog/feed.xml",
       "feed_title": "Hugging Face - Blog",
       "status": "ok",
-      "items": 11,
+      "items": 13,
       "error": null
     }
   ],
   "days": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-10",
     "2026-12-09",
