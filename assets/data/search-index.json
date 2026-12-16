@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:45:41+00:00",
+  "generated_at": "2026-12-16T22:44:30+00:00",
   "themes": [
     "Models",
     "Agents",
@@ -11,6 +11,28 @@
     "Multimodal"
   ],
   "items": [
+    {
+      "id": "8fca7656449d9c23",
+      "title": "Hugging Face Memo Series",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Open Source"
+      ]
+    },
+    {
+      "id": "f8c3f68171974b15",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "summary": "",
+      "kind": "article",
+      "themes": []
+    },
     {
       "id": "35773b462ed855d7",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",

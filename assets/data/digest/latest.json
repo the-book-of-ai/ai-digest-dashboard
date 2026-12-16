@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/2026-12-December-digest.qmd",
-  "generated_at": "2026-12-16T14:45:41+00:00",
+  "generated_at": "2026-12-16T22:44:31+00:00",
   "items": [
     {
       "id": "11c4e45c48d0b1e5",
@@ -703,9 +703,60 @@
       "source": "Book of AI",
       "summary": "",
       "kind": "breaking"
+    },
+    {
+      "id": "9723f10ab8f6da8a",
+      "title": "OpenAI submits its first in-house chip, Jalapeño, to SemiAnalysis's AgentX agentic inference benchmark, posting up to 17x the performance per watt of NVIDIA Vera Rubin NVL72",
+      "url": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+      "date": "2026-12-15",
+      "published": "2026-12-15T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "d26d1c65315aee32",
+      "title": "NVIDIA releases Nemotron 3.5 Decision, an open 8B model for the routing, action-checking and prioritization decisions inside agents",
+      "url": "https://x.com/NVIDIAAI/status/2132869189526512018",
+      "date": "2026-12-15",
+      "published": "2026-12-15T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "96cdf20389d695d3",
+      "title": "Sakana AI open-sources Sakana Code, its Apache-2.0 coding agent app and CLI, with Fugu Max v2, a multi-model orchestration model it says tops Terminal-Bench 4.0 at a fraction of the cost",
+      "url": "https://x.com/SakanaAILabs/status/2132652765755359386",
+      "date": "2026-12-14",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "992bc9be2882761a",
+      "title": "Fly.io makes Sprites 2.0 generally available, adding forking, custom images and 2x faster restores to its sandboxes",
+      "url": "https://x.com/flydotio/status/2132867187635331215",
+      "date": "2026-12-15",
+      "published": "2026-12-15T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "6514209d1b923823",
+      "title": "Google DeepMind launches Lyria 4, a music model that maps out a song from your own recordings so you can rework sections, genres or stems",
+      "url": "https://x.com/GoogleDeepMind/status/2132898781733761348",
+      "date": "2026-12-15",
+      "published": "2026-12-15T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
     }
   ],
   "days": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-12",
     "2026-12-11",
