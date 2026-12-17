@@ -3,6 +3,24 @@
   "timezone": "America/Los_Angeles",
   "items": [
     {
+      "id": "6e2e16a0dcfb3526",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-17T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "408eec5c06762eb7",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-17T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
       "id": "8fca7656449d9c23",
       "title": "Hugging Face Memo Series",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
