@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:51:06+00:00",
+  "generated_at": "2026-12-17T21:27:10+00:00",
   "themes": [
     "Models",
     "Agents",
@@ -11,6 +11,28 @@
     "Multimodal"
   ],
   "items": [
+    {
+      "id": "3da94ff0babc8a0c",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Models"
+      ]
+    },
+    {
+      "id": "095590ad8c1069ef",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "kind": "article",
+      "themes": []
+    },
     {
       "id": "6e2e16a0dcfb3526",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
