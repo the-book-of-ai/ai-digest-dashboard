@@ -3,6 +3,15 @@
   "timezone": "America/Los_Angeles",
   "items": [
     {
+      "id": "6980c9af86c2bab4",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-17T22:51:03+00:00",
+      "kind": "article"
+    },
+    {
       "id": "095590ad8c1069ef",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
