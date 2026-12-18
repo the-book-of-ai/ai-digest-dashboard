@@ -12,6 +12,15 @@
       "kind": "article"
     },
     {
+      "id": "120b6e63fa504747",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-18T00:00:00+00:00",
+      "kind": "article"
+    },
+    {
       "id": "6980c9af86c2bab4",
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:01:46+00:00",
+  "generated_at": "2026-12-18T14:17:15+00:00",
   "themes": [
     "Models",
     "Agents",
@@ -11,6 +11,19 @@
     "Multimodal"
   ],
   "items": [
+    {
+      "id": "120b6e63fa504747",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "Hugging Face - Blog",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "",
+      "kind": "article",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
+    },
     {
       "id": "3da94ff0babc8a0c",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
