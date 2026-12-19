@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/2026-12-December-digest.qmd",
-  "generated_at": "2026-12-19T02:30:06+00:00",
+  "generated_at": "2026-12-19T08:29:56+00:00",
   "items": [
     {
       "id": "11c4e45c48d0b1e5",
@@ -753,9 +753,70 @@
       "source": "Book of AI",
       "summary": "",
       "kind": "breaking"
+    },
+    {
+      "id": "0c8ca3f8fed70dd2",
+      "title": "Google rolls out Gemini Helium globally, matching Gemini Hydrogen's top intelligence score with over 40% fewer output tokens and up to 2x faster coding turns at xhigh",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "e9e1092f67d339b0",
+      "title": "Meta releases Muse Glimmer 1.5, an Apache-2.0 30B dense multimodal model for local agentic coding on a single consumer GPU or Mac, alongside muse-inference",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "224efa9add59aa27",
+      "title": "OpenAI and Etched show OpenAI's models writing a Kimi-K3 MLA kernel from scratch and optimizing it to 97% of its estimated ceiling in 28 hours on Etched's custom chip",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "10f411cea6de0057",
+      "title": "Anthropic introduces self-hosted Claude Managed Agents to run autonomous agents in customers' own cloud or on-prem infrastructure with local sandboxes and session history",
+      "url": "https://x.com/ClaudeDevs/status/2134007389573517371",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "47376493472afdd0",
+      "title": "Anthropic updates FlashProve, its provable-inference prototype, making it up to 30x more efficient while verifying safeguards and keeping model architecture private",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "a8c10f3868b6ca10",
+      "title": "Epoch AI compares writing patterns across 131 models and finds stylistic evidence suggesting several Chinese models (including Kimi K3, GLM-5.3 and DeepSeek-V4-Pro) learned from U.S. frontier models",
+      "url": "https://epoch.ai/publications/evidence-of-distillation",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
     }
   ],
   "days": [
+    "2026-12-18",
     "2026-12-15",
     "2026-12-14",
     "2026-12-12",
