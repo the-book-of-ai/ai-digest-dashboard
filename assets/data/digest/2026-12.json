@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "source": "https://raw.githubusercontent.com/the-book-of-ai/source/main/digest/2026-12-December-digest.qmd",
-  "generated_at": "2026-12-20T01:22:51+00:00",
+  "generated_at": "2026-12-20T06:56:50+00:00",
   "items": [
     {
       "id": "11c4e45c48d0b1e5",
@@ -808,6 +808,56 @@
       "id": "a8c10f3868b6ca10",
       "title": "Epoch AI compares writing patterns across 131 models and finds stylistic evidence suggesting several Chinese models (including Kimi K3, GLM-5.3 and DeepSeek-V4-Pro) learned from U.S. frontier models",
       "url": "https://epoch.ai/publications/evidence-of-distillation",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "d79ecb488fed280a",
+      "title": "NVIDIA open-sources NOCA (NVIDIA-Labs Open Computer Agent), an Apache-2.0 framework with five harness-level controls outside the model to keep computer-use agents within scope across isolated machines",
+      "url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "4aadaedbd1784cbd",
+      "title": "Anthropic says its next Claude Opus model will block LLM pretraining research, aiming to keep public models near Claude Opus 5.5 on LLM R&D while falling back to earlier models",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "5937d2e66e8cf986",
+      "title": "NVIDIA releases Nemotron-Labs Cascade-3, an open 30B MoE (3B active) agentic coding model trained across nearly 1M environments and tasks with Cascade RL and multi-domain on-policy distillation",
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "ddaf58aca7083afa",
+      "title": "OpenAI publishes an internal oversight study of 150,000 Codex sessions finding agent research-design decisions rose 16x from April to November while researchers correctly identified only 51% of their agents' most important choices",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "Book of AI",
+      "summary": "",
+      "kind": "breaking"
+    },
+    {
+      "id": "24139ad42e01a668",
+      "title": "Tether AI Research open-sources QVAC Grid, an Apache-2.0 pure C++ inference engine for on-prem NVIDIA H100 and B300 GPUs claiming up to 2.6x faster responses than SGLang and vLLM",
+      "url": "https://tether.io/news/tether-introduces-qvac-grid-the-fastest-inference-engine-for-on-prem-ai/",
       "date": "2026-12-18",
       "published": "2026-12-18T12:00:00+00:00",
       "source": "Book of AI",
