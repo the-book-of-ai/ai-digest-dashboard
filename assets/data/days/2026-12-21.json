@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-21",
+  "timezone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "662b7c25da87d24e",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-21T18:12:39+00:00",
+      "kind": "article"
+    },
+    {
+      "id": "fa119e6c517b95bf",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face - Blog",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-21T17:08:49+00:00",
+      "kind": "article"
+    }
+  ]
+}
